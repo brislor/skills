@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Android",
+      "description": "Android / Flutter build and release tooling.",
+      "skills": [
+        "android-jks-signing"
+      ]
+    }
+  ]
+}
