@@ -6,13 +6,13 @@ Personal Agent Skills collection, compatible with [skills.sh](https://www.skills
 
 ```bash
 # 安装全部技能
-npx skills add <your-github-username>/skills
+npx skills add brislor/skills
 
 # 只安装指定技能
-npx skills add <your-github-username>/skills --skill android-jks-signing
+npx skills add brislor/skills --skill android-jks-signing
 
 # 指定 Agent
-npx skills add <your-github-username>/skills --skill android-jks-signing -a claude-code
+npx skills add brislor/skills --skill android-jks-signing -a claude-code
 ```
 
 ## Skills
